@@ -15,6 +15,9 @@ Desktop.ini
 *.swo
 *~
 
+# ---- 工具 / 工作区数据 ----
+.workbuddy/
+
 # ---- 日志与临时文件 ----
 *.log
 *.tmp
